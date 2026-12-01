@@ -48,3 +48,7 @@ Z = 4x₁ + x₂ + x₃ + 2x₄
 ```bash
 python3 lab1/simplex.py
 ```
+
+## Подкаст
+
+[Рефлексивный вывод](https://drive.google.com/drive/folders/1xx8kP32oMpwgh-n_arnFDMAd2iFT0Te-?usp=sharing)
